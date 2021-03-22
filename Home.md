@@ -1,4 +1,4 @@
-Welcome to the WannaHookLib wiki!
+## Welcome to the WannaHookLib wiki!
 
 **Openning a thread**
 ` LoadApp(void*);`
